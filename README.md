@@ -1,164 +1,110 @@
-<!--
-  GITHUB PROFILE README
-  1. Create a PUBLIC repository named exactly after your GitHub username.
-  2. Put this README.md in the repository root.
-  3. Replace YOUR_GITHUB_USERNAME everywhere with your exact username.
-  4. The contribution-snake workflow is included in .github/workflows/snake.yml.
--->
-
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:101827,48:164E63,100:0F766E&text=VANSH%20MEHTA&fontColor=F8FAFC&fontSize=48&fontAlignY=38&desc=DEVELOPER%20%7C%20BUILDER%20%7C%20LIFELONG%20LEARNER&descAlignY=60&descSize=14&animation=fadeIn" width="100%" alt="Animated header banner" />
 
-  <br />
-
-  <img src="https://github.com/YOUR_GITHUB_USERNAME.png" width="142" height="142" alt="Vansh's GitHub avatar" />
-
-  <br /><br />
-
-  <a href="https://github.com/YOUR_GITHUB_USERNAME?tab=followers">
-    <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge&logo=github&label=FOLLOWERS&color=0F766E" alt="GitHub followers" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=164E63&label=PROFILE+VIEWS" alt="Profile views" />
-  <a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-My%20Repositories-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
-  </a>
-
-  <br /><br />
-
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=2DD4BF&center=true&vCenter=true&width=760&lines=Turning+ideas+into+working+projects;Building+for+the+web+and+beyond;Exploring+AI%2C+software+and+cybersecurity;Learning+by+making+things+that+work" alt="Animated typing introduction" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:101827,45:16324F,100:0F766E&text=VANSH%20MEHTA&fontColor=F8FAFC&fontSize=48&fontAlignY=38&desc=ENGINEERING%20STUDENT%20%7C%20DEVELOPER&descAlignY=60&descSize=15&animation=fadeIn" width="100%" alt="Vansh Mehta — Engineering Student and Developer" />
 
 <br />
 
-## &nbsp; A little about me
+<img src="https://github.com/YOUR_GITHUB_USERNAME.png" width="150" height="150" alt="Vansh Mehta's GitHub avatar" />
 
-Hi, I'm **Vansh**. I enjoy taking an idea, figuring out how it should work, and turning it into a real project. My repositories cover a mix of practical applications, web experiences, experiments, and problem-solving projects.
+<br /><br />
 
-I'm interested in the space where **software, thoughtful design, and useful technology** meet. I like learning by building, testing, breaking things, and improving them.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=950&color=2DD4BF&center=true&vCenter=true&width=760&lines=Building+useful+things+with+code;Learning+by+building%2C+testing%2C+and+improving;Interested+in+software%2C+AI%2C+and+security;Curiosity+first.+Good+engineering+always." alt="Animated introduction" />
 
-- Building projects across web development, applications, AI, and security.
-- Interested in clean interfaces, useful features, and reliable implementation.
-- Always exploring new tools and getting better through hands-on work.
+</div>
 
-## &nbsp; Projects & repositories
+---
 
-A selection of projects currently on my GitHub. Open a repository to explore its code, implementation, and details.
+## About me
+
+I'm **Vansh Mehta**, a B.Tech engineering student who enjoys turning ideas into practical software. I like understanding how things work, experimenting with different technologies, and improving an idea until it becomes genuinely useful.
+
+My interests sit around **software development, web technologies, applied AI, and cybersecurity**. I care about more than making something run: I also think about usability, clear design, reliability, and the small details that make software better to use.
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3>🛟 LifeGuard</h3>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/LifeGuard"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Open LifeGuard repository" /></a>
+    <td width="50%" valign="top">
+      <strong>🎓 Background</strong><br />
+      B.Tech engineering student
     </td>
-    <td width="33%" valign="top">
-      <h3>🧩 DecodeLab Intern Projects</h3>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/DecodeLab-Intern-projs"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-164E63?style=for-the-badge&logo=github&logoColor=white" alt="Open DecodeLab internship projects repository" /></a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🎬 CineVerse</h3>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/CineVerse"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Open CineVerse repository" /></a>
+    <td width="50%" valign="top">
+      <strong>🌏 Based in</strong><br />
+      India
     </td>
   </tr>
   <tr>
-    <td valign="top">
-      <h3>🎌 Animetrix</h3>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/Animetrix"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-164E63?style=for-the-badge&logo=github&logoColor=white" alt="Open Animetrix repository" /></a>
+    <td width="50%" valign="top">
+      <strong>🧭 Areas of interest</strong><br />
+      Software · Web · AI · Cybersecurity
     </td>
-    <td valign="top">
-      <h3>📶 WifiWatch</h3>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/WifiWatch"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Open WifiWatch repository" /></a>
-    </td>
-    <td valign="top">
-      <h3>⚖️ BMI Calculator</h3>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/BMI-calculator"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-164E63?style=for-the-badge&logo=github&logoColor=white" alt="Open BMI calculator repository" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>🏎️ Auto Elite</h3>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/Auto-Elite-A-Car-Dealership-Website"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Open Auto Elite repository" /></a>
-    </td>
-    <td valign="top">
-      <h3>✅ Priority Do App</h3>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/Priority-Do-App"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-164E63?style=for-the-badge&logo=github&logoColor=white" alt="Open Priority Do App repository" /></a>
-    </td>
-    <td valign="top">
-      <h3>🌦️ Weather App</h3>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/Weather-app"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Open Weather App repository" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>💡 Insight Illuminators</h3>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/Insight-Illuminators"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-164E63?style=for-the-badge&logo=github&logoColor=white" alt="Open Insight Illuminators repository" /></a>
-    </td>
-    <td valign="top">
-      <h3>🏏 CricketAtlas</h3>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/CricketAtlas"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Open CricketAtlas repository" /></a>
-    </td>
-    <td valign="top">
-      <h3>🧠 AL Enterprise Knowledge Assistant</h3>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/Al-Enterprise-Knowledge-Assistant"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-164E63?style=for-the-badge&logo=github&logoColor=white" alt="Open AL Enterprise Knowledge Assistant repository" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>🌿 AyurSafe</h3>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/AyurSafe"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Open AyurSafe repository" /></a>
-    </td>
-    <td valign="top">
-      <h3>🛡️ AI Network Vulnerability Assessment</h3>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/ai-network-vulnerability-assessment"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-164E63?style=for-the-badge&logo=github&logoColor=white" alt="Open AI network vulnerability assessment repository" /></a>
-    </td>
-    <td valign="top">
-      <h3>✨ Luxentis</h3>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/Luxentis"><img src="https://img.shields.io/badge/OPEN%20REPOSITORY-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Open Luxentis repository" /></a>
+    <td width="50%" valign="top">
+      <strong>⚙️ My approach</strong><br />
+      Understand · Build · Test · Improve
     </td>
   </tr>
 </table>
 
-## &nbsp; Tech stack & tools
+## What I enjoy working on
+
+- **Software development** — building practical applications and solving problems through code.
+- **Web development** — creating clean, responsive interfaces and useful web experiences.
+- **Applied AI** — exploring how AI can support real workflows and everyday tools.
+- **Cybersecurity** — learning about secure systems, network fundamentals, and responsible security practices.
+- **Engineering and design** — connecting functionality with thoughtful, understandable user experiences.
+
+## Technologies I work with
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,html,css,react,flask,sqlite,dart,flutter,androidstudio,git,github,vscode,linux&perline=8" alt="Technologies and development tools" />
+  <strong>Languages</strong><br />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts&theme=dark" alt="Python, C, C++, JavaScript, and TypeScript" />
+  <br /><br />
+  <strong>Web and application development</strong><br />
+  <img src="https://skillicons.dev/icons?i=html,css,react,flask,dart,flutter&theme=dark" alt="HTML, CSS, React, Flask, Dart, and Flutter" />
+  <br /><br />
+  <strong>Tools and platforms</strong><br />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,linux,sqlite&theme=dark" alt="Git, GitHub, VS Code, Android Studio, Linux, and SQLite" />
 </p>
 
-## &nbsp; GitHub at a glance
+## What I'm focusing on
 
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&bg_color=0D1117&title_color=2DD4BF&icon_color=2DD4BF&text_color=C9D1D9" alt="GitHub statistics" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=2DD4BF&text_color=C9D1D9" alt="Most used programming languages" />
-</div>
+I’m strengthening my software engineering foundations while exploring how to build applications that are **useful, secure, and reliable**. I’m particularly interested in practical AI, application security, and the connection between software and real-world engineering.
 
-<br />
+## A few principles I follow
 
-<div align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0D1117&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC" alt="GitHub contribution streak" />
-</div>
+<table>
+  <tr>
+    <td valign="top" width="33%">
+      <h3 align="center">01 · Learn</h3>
+      <p align="center">Understand the problem and the tools before reaching for a solution.</p>
+    </td>
+    <td valign="top" width="33%">
+      <h3 align="center">02 · Build</h3>
+      <p align="center">Turn ideas into working software with attention to usability.</p>
+    </td>
+    <td valign="top" width="33%">
+      <h3 align="center">03 · Improve</h3>
+      <p align="center">Test, learn from mistakes, and refine the result.</p>
+    </td>
+  </tr>
+</table>
 
-<br />
+## Let's connect
 
-<div align="center">
-  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=C9D1D9&line=2DD4BF&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph" />
-</div>
-
-## &nbsp; Contribution animation
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" width="100%" />
-</div>
-
-## &nbsp; Let's connect
-
-<div align="center">
+<p align="center">
   <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-</div>
-
-<br />
+  &nbsp;
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0F766E,55:164E63,100:101827" width="100%" alt="Footer banner" />
-  <sub>Build with curiosity. Improve with every iteration.</sub>
+  <sub>Curious by nature. Practical by design. Always improving.</sub>
+  <br /><br />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0F766E,55:16324F,100:101827" width="100%" alt="Decorative footer banner" />
 </div>

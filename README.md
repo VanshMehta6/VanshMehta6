@@ -1,3 +1,13 @@
+<!--
+  GITHUB PROFILE README
+  Replace the following placeholders before publishing:
+  - YOUR_GITHUB_USERNAME
+  - YOUR_LINKEDIN_URL
+  - YOUR_EMAIL
+
+  All profile content and embeds are managed from this README.md.
+-->
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:101827,45:16324F,100:0F766E&text=VANSH%20MEHTA&fontColor=F8FAFC&fontSize=48&fontAlignY=38&desc=ENGINEERING%20STUDENT%20%7C%20DEVELOPER&descAlignY=60&descSize=15&animation=fadeIn" width="100%" alt="Vansh Mehta — Engineering Student and Developer" />

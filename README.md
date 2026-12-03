@@ -1,86 +1,88 @@
 <p align="center">
-  <img src="peek.gif" alt="Vansh Mehta — App, Software and Website Developer" width="100%" />
+  <img src="assets/peek.gif" alt="Animated illustrated portrait of Vansh Mehta peeking from behind his name" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=56DCCF&center=true&vCenter=true&width=820&height=48&lines=App+Developer;Software+Developer;Website+Developer;Turning+ideas+into+useful+digital+experiences" alt="Animated developer roles" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=56DCCF&center=true&vCenter=true&width=820&height=42&lines=Turning+ideas+into+useful+digital+experiences;Think+%E2%80%A2+Design+%E2%80%A2+Develop;Always+learning%2C+building+and+improving" alt="A short animated developer tagline" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILD-52DCCF?style=flat-square&labelColor=0B1B2B&logoColor=0B1B2B" alt="Build" />
-  <img src="https://img.shields.io/badge/CREATE-EAF4F2?style=flat-square&labelColor=0B1B2B" alt="Create" />
-  <img src="https://img.shields.io/badge/INNOVATE-52DCCF?style=flat-square&labelColor=0B1B2B" alt="Innovate" />
-</p>
-
-<p align="center">
-  <i>Code with purpose · Design with care · Build to solve</i>
+  <b>Code with purpose&nbsp; · &nbsp;Design with care&nbsp; · &nbsp;Build to solve</b>
 </p>
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1B2B,100:123C49&height=66&section=header&text=ABOUT%20ME&fontSize=25&fontColor=EAF4F2&fontFamily=Montserrat&fontAlign=6&fontAlignY=55&animation=fadeIn" width="100%" alt="About me" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1B2B,100:123C49&height=72&section=header&text=ABOUT%20ME&fontSize=27&fontColor=EAF4F2&fontFamily=Montserrat&fontAlign=50&fontAlignY=55&animation=fadeIn" width="100%" alt="About me" />
 
 Hey, I'm **Vansh Mehta** — a B.Tech student and developer who enjoys turning ideas into practical digital experiences.
 
-I work across **apps, software and websites**. I like the mix of logic and design: understanding a problem, shaping a useful experience, and building something people can actually use. I'm interested in technology beyond the screen too, especially where software, hardware and engineering meet.
+I work across **app, software and website development**. I enjoy understanding a problem, shaping a useful experience and building a solution that feels clear and simple to use. I'm also interested in the connection between software, hardware and engineering.
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1B2B,100:123C49&height=66&section=header&text=WHAT%20I%20DO&fontSize=25&fontColor=EAF4F2&fontFamily=Montserrat&fontAlign=6&fontAlignY=55&animation=fadeIn" width="100%" alt="What I do" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1B2B,100:123C49&height=72&section=header&text=WHAT%20I%20DO&fontSize=27&fontColor=EAF4F2&fontFamily=Montserrat&fontAlign=50&fontAlignY=55&animation=fadeIn" width="100%" alt="What I do" />
 
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <h3>📱 App Development</h3>
-      Building useful mobile experiences with clear flows and thoughtful interfaces.
-    </td>
-    <td width="33%" align="center" valign="top">
-      <h3>⚙️ Software Development</h3>
-      Creating applications, tools and logic-driven solutions to practical problems.
-    </td>
-    <td width="33%" align="center" valign="top">
-      <h3>🌐 Website Development</h3>
-      Developing responsive websites with attention to usability and presentation.
-    </td>
-  </tr>
-</table>
+### 📱 App Development
+Building useful mobile experiences with clear flows and thoughtful interfaces.
+
+### ⚙️ Software Development
+Creating applications, tools and logic-driven solutions to practical problems.
+
+### 🌐 Website Development
+Developing responsive websites with attention to usability, structure and presentation.
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1B2B,100:123C49&height=66&section=header&text=MY%20TOOLKIT&fontSize=25&fontColor=EAF4F2&fontFamily=Montserrat&fontAlign=6&fontAlignY=55&animation=fadeIn" width="100%" alt="My toolkit" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1B2B,100:123C49&height=72&section=header&text=MY%20TOOLKIT&fontSize=27&fontColor=EAF4F2&fontFamily=Montserrat&fontAlign=50&fontAlignY=55&animation=fadeIn" width="100%" alt="My toolkit" />
 
 These are technologies and tools I've worked with while learning and building. I keep expanding this toolkit as I take on new challenges.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js,ts,react,flask,dart,flutter,git,github,vscode,androidstudio&theme=dark&perline=8" alt="C, C++, Python, HTML, CSS, JavaScript, TypeScript, React, Flask, Dart, Flutter, Git, GitHub, VS Code and Android Studio" />
+**Languages & web**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js,ts&theme=dark&perline=7" alt="C, C++, Python, HTML, CSS, JavaScript and TypeScript" />
+</p>
+
+**Frameworks & platforms**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,flask,dart,flutter&theme=dark&perline=6" alt="React, Flask, Dart and Flutter" />
+</p>
+
+**Development tools**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio&theme=dark&perline=6" alt="Git, GitHub, VS Code and Android Studio" />
 </p>
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1B2B,100:123C49&height=66&section=header&text=HOW%20I%20LIKE%20TO%20BUILD&fontSize=23&fontColor=EAF4F2&fontFamily=Montserrat&fontAlign=6&fontAlignY=55&animation=fadeIn" width="100%" alt="How I like to build" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1B2B,100:123C49&height=72&section=header&text=HOW%20I%20LIKE%20TO%20BUILD&fontSize=25&fontColor=EAF4F2&fontFamily=Montserrat&fontAlign=50&fontAlignY=55&animation=fadeIn" width="100%" alt="How I like to build" />
 
-| **01 · Understand** | **02 · Create** | **03 · Improve** |
-|:---:|:---:|:---:|
-| Start with the problem and the people using the solution. | Turn the idea into a clear, usable experience. | Test, refine and keep making the result better. |
+**01 · Understand**  
+Start with the problem, the people using the solution and what would make it genuinely useful.
 
-I value **practical problem-solving, readable code, thoughtful design and continuous improvement** over adding complexity just for the sake of it.
+**02 · Create**  
+Turn the idea into a clear, usable experience with thoughtful implementation.
 
----
+**03 · Improve**  
+Test, refine and keep making the result better instead of adding complexity for its own sake.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1B2B,100:123C49&height=66&section=header&text=CURRENTLY%20EXPLORING&fontSize=23&fontColor=EAF4F2&fontFamily=Montserrat&fontAlign=6&fontAlignY=55&animation=fadeIn" width="100%" alt="Currently exploring" />
-
-- Robotics and the connection between hardware and software.
-- Product design and better ways to turn ideas into working solutions.
-- Engineering concepts that connect digital systems with the real world.
+I value **practical problem-solving, readable code, thoughtful design and continuous improvement**.
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1B2B,100:123C49&height=66&section=header&text=LET'S%20CONNECT&fontSize=25&fontColor=EAF4F2&fontFamily=Montserrat&fontAlign=6&fontAlignY=55&animation=fadeIn" width="100%" alt="Let's connect" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1B2B,100:123C49&height=72&section=header&text=BEYOND%20THE%20SCREEN&fontSize=25&fontColor=EAF4F2&fontFamily=Montserrat&fontAlign=50&fontAlignY=55&animation=fadeIn" width="100%" alt="Beyond the screen" />
+
+- Exploring **robotics** and the connection between hardware and software.
+- Learning more about **product design** and better user experiences.
+- Interested in practical engineering, automation and technology that solves real problems.
+
+---
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1B2B,100:123C49&height=72&section=header&text=LET'S%20CONNECT&fontSize=27&fontColor=EAF4F2&fontFamily=Montserrat&fontAlign=50&fontAlignY=55&animation=fadeIn" width="100%" alt="Let's connect" />
 
 <p align="center">
-  <a href="https://github.com/VanshMehta6">
-    <img src="https://img.shields.io/badge/GitHub-101B2A?style=for-the-badge&logo=github&logoColor=EAF4F2" alt="GitHub" />
-  </a>
   <a href="https://www.linkedin.com/in/mehta-vansh146/">
     <img src="https://img.shields.io/badge/LinkedIn-123B53?style=for-the-badge&logo=linkedin&logoColor=EAF4F2" alt="LinkedIn" />
   </a>
@@ -95,5 +97,5 @@ I value **practical problem-solving, readable code, thoughtful design and contin
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:123C49,100:0B1B2B&height=120&section=footer&animation=twinkling" width="100%" alt="Teal wave footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:123C49,100:0B1B2B&height=130&section=footer&animation=twinkling" width="100%" alt="Animated teal wave footer" />
 </p>

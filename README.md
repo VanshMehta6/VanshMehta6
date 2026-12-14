@@ -1,14 +1,3 @@
-<!--
-VANSH MEHTA — GitHub Profile README
-
-Before publishing, update these two links:
-- YOUR_LINKEDIN_USERNAME
-- YOUR_EMAIL
-
-Keep the assets/ folder beside this README.md in your profile repository.
-No GitHub Actions workflow or YAML file is required.
--->
-
 <p align="center">
   <img src="assets/vansh-peek.gif" alt="Animated illustrated banner of Vansh Mehta peeking from behind his name" width="100%" />
 </p>
@@ -22,11 +11,11 @@ No GitHub Actions workflow or YAML file is required.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+  <a href="www.linkedin.com/in/mehta-vansh146/">
     <img src="https://img.shields.io/badge/LINKEDIN-102B3A?style=for-the-badge&logo=linkedin&logoColor=65DCCB" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:vanshmehta146@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-102B3A?style=for-the-badge&logo=gmail&logoColor=65DCCB" alt="Email" />
   </a>
 </p>

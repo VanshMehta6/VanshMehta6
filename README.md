@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/vansh-peek.gif" alt="Animated illustrated banner of Vansh Mehta peeking from behind his name" width="100%" />
+  <img src="assets/peek.gif" alt="Animated illustrated banner of Vansh Mehta peeking from behind his name" width="100%" />
 </p>
 
 <p align="center">

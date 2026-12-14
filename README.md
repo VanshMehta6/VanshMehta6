@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="www.linkedin.com/in/mehta-vansh146/">
+  <a href="https://www.linkedin.com/in/mehta-vansh146/">
     <img src="https://img.shields.io/badge/LINKEDIN-102B3A?style=for-the-badge&logo=linkedin&logoColor=65DCCB" alt="LinkedIn" />
   </a>
   &nbsp;
@@ -85,11 +85,11 @@ Outside day-to-day app and software work, I'm curious about **robotics**, the co
 I'm always interested in meeting people who enjoy building useful things, exchanging ideas and learning through collaboration.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+  <a href="https://www.linkedin.com/in/mehta-vansh146/">
     <img src="https://img.shields.io/badge/LinkedIn-123B53?style=for-the-badge&logo=linkedin&logoColor=EAF4F2" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:vanshmehta146@gmail.com">
     <img src="https://img.shields.io/badge/Email-176C70?style=for-the-badge&logo=gmail&logoColor=EAF4F2" alt="Email" />
   </a>
 </p>
